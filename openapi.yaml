@@ -31,7 +31,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The 2-letter country code for which you want to get the holidays
+          description: >-
+            The country to get holidays for: an ISO 3166-1 alpha-2 code such as
+            US or GB. Alpha-3 codes (USA, DEU), English country names (Germany)
+            and UK are also accepted
           example: US
         - name: year
           in: query
