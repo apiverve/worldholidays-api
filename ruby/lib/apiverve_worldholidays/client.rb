@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'country' => { type: 'string', required: true, min_length: 2, max_length: 2 }, 'year' => { type: 'integer', required: false, min: 2000, max: 2050 }, 'region' => { type: 'string', required: false }, 'type' => { type: 'string', required: false }, 'date' => { type: 'string', required: false, format: 'date' } }
+      VALIDATION_RULES = { 'country' => { type: 'string', required: true, min_length: 2, max_length: 56 }, 'year' => { type: 'integer', required: false, min: 2000, max: 2050 }, 'region' => { type: 'string', required: false }, 'type' => { type: 'string', required: false }, 'date' => { type: 'string', required: false, format: 'date' } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
