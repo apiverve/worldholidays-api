@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'country' => ['type' => 'string', 'required' => true, 'minLength' => 2, 'maxLength' => 2],
+        'country' => ['type' => 'string', 'required' => true, 'minLength' => 2, 'maxLength' => 56],
         'year' => ['type' => 'integer', 'required' => false, 'min' => 2000, 'max' => 2050],
         'region' => ['type' => 'string', 'required' => false],
         'type' => ['type' => 'string', 'required' => false],
