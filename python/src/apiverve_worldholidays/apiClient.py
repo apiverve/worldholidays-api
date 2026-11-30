@@ -24,7 +24,7 @@ class ValidationError(WorldholidaysAPIClientError):
 class WorldholidaysAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "country": {"type": "string", "required": True, "minLength": 2, "maxLength": 2},
+        "country": {"type": "string", "required": True, "minLength": 2, "maxLength": 56},
         "year": {"type": "integer", "required": False, "min": 2000, "max": 2050, "default": 2026},
         "region": {"type": "string", "required": False},
         "type": {"type": "string", "required": False},
