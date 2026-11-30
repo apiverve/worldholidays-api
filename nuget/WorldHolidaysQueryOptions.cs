@@ -11,7 +11,7 @@ namespace APIVerve.API.WorldHolidays
     public class WorldHolidaysQueryOptions
     {
         /// <summary>
-        /// The 2-letter country code for which you want to get the holidays
+        /// The country to get holidays for: an ISO 3166-1 alpha-2 code such as US or GB. Alpha-3 codes (USA, DEU), English country names (Germany) and UK are also accepted
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
