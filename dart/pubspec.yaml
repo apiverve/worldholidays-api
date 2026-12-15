@@ -1,6 +1,6 @@
 name: apiverve_worldholidays
 description: "World Holidays lists public holidays and observances for any two-letter country code, optionally for a state or region. It returns holiday dates, local and English names, day of week, event types and substitute-day flags, and can check whether a single date is a holiday."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/worldholidays?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/worldholidays-api/tree/main/dart
 
