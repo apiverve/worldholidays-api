@@ -4,6 +4,6 @@ require_relative "apiverve_worldholidays/client"
 
 module APIVerve
   module Worldholidays
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
